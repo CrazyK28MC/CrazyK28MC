@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Corner Barbershop | La Puente, CA — Fades, Beard Trims & Hot Towel Shaves</title>
+<meta name="description" content="Family-owned barbershop on the corner of Amar Rd in La Puente, CA. Skin fades, straight razor lineups, hot towel shaves and kids cuts. Walk-ins always welcome, six days a week.">
+<meta name="keywords" content="barbershop La Puente, barber near me, fade haircut, beard trim, hot towel shave, La Puente CA barber">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://thecornerbarbershop.example.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="The Corner Barbershop | La Puente, CA">
+<meta property="og:description" content="Precision fades, straight razor lineups & hot towel shaves on the corner of Amar Rd. Family-owned, walk-ins welcome, six days a week.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://thecornerbarbershop.example.com/">
+<meta property="og:site_name" content="The Corner Barbershop">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Corner Barbershop | La Puente, CA">
+<meta name="twitter:description" content="Precision fades, straight razor lineups & hot towel shaves on the corner of Amar Rd. Walk-ins welcome, six days a week.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80">
+
+<!-- LocalBusiness Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "The Corner Barbershop",
+  "image": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80",
+  "@id": "https://thecornerbarbershop.example.com/",
+  "url": "https://thecornerbarbershop.example.com/",
+  "telephone": "+16265550142",
+  "priceRange": "$15-$50",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "15552 Amar Rd",
+    "addressLocality": "La Puente",
+    "addressRegion": "CA",
+    "postalCode": "91744",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 34.0335,
+    "longitude": -117.9490
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "09:00",
+      "closes": "19:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/",
+    "https://www.facebook.com/"
+  ],
+  "servesCuisine": null,
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "212"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#14110d;
+    --ink-2:#1d1811;
+    --ink-3:#251f16;
+    --cream:#f2e8d5;
+    --cream-dim:#c9bea9;
+    --red:#c1392b;
+    --red-dim:#8f2a1f;
+    --navy:#2c4a63;
+    --gold:#cb9a3b;
+    --gold-bright:#e3b451;
+    --line: rgba(242,232,213,0.14);
+    --shadow: 0 30px 60px -20px rgba(0,0,0,0.6);
+    --ease: cubic-bezier(0.65,0,0.35,1);
+    --ease-out: cubic-bezier(0.16,1,0.3,1);
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ scroll-behavior:auto; }
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--cream);
+    font-family:'Archivo',sans-serif;
+    font-weight:400;
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ list-style:none; margin:0; padding:0; }
+  button{ font-family:inherit; cursor:pointer; }
+  h1,h2,h3,h4{ margin:0; font-family:'Anton',sans-serif; font-weight:400; letter-spacing:0.01em; text-wrap:balance; }
+  p{ margin:0; }
+  section{ position:relative; }
+  .wrap{ max-width:1240px; margin:0 auto; padding-left:6vw; padding-right:6vw; }
+  ::selection{ background:var(--red); color:var(--cream); }
+
+  /* film grain texture overlay */
+  .grain{
+    position:fixed; inset:0; z-index:9998; pointer-events:none;
+    opacity:0.05; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-size:0.72rem; letter-spacing:0.22em; text-transform:uppercase;
+    font-weight:700; color:var(--gold-bright);
+  }
+  .eyebrow::before{ content:''; width:22px; height:2px; background:var(--red); display:inline-block; }
+
+  .stripe-rule{
+    height:6px; width:100%;
+    background:repeating-linear-gradient(115deg,
+      var(--red) 0 26px, var(--cream) 26px 52px, var(--navy) 52px 78px);
+    opacity:0.9;
+  }
+
+  /* ===== Preloader ===== */
+  #preloader{
+    position:fixed; inset:0; z-index:10000;
+    background:var(--ink);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px;
+  }
+  #preloader .pre-mark{
+    font-family:'Anton',sans-serif; font-size:clamp(2.2rem,7vw,4rem);
+    letter-spacing:0.02em; color:var(--cream); text-align:center; line-height:0.95;
+  }
+  #preloader .pre-mark span{ color:var(--red); }
+  .pre-bar{ width:min(320px,60vw); height:3px; background:rgba(242,232,213,0.15); position:relative; overflow:hidden; }
+  .pre-bar i{ position:absolute; left:0; top:0; bottom:0; width:0%; background:linear-gradient(90deg,var(--red),var(--gold)); }
+  .pre-pct{ font-size:0.75rem; letter-spacing:0.2em; color:var(--cream-dim); text-transform:uppercase; }
+
+  /* ===== Nav ===== */
+  header.nav{
+    position:fixed; top:0; left:0; right:0; z-index:900;
+    padding:22px 0;
+    transition:background 0.4s var(--ease), padding 0.4s var(--ease), box-shadow 0.4s var(--ease), border-color .4s var(--ease);
+    border-bottom:1px solid transparent;
+  }
+  header.nav.scrolled{
+    background:rgba(20,17,13,0.92);
+    backdrop-filter:blur(10px);
+    padding:14px 0;
+    border-bottom-color:var(--line);
+    box-shadow:0 10px 30px -18px rgba(0,0,0,0.7);
+  }
+  .nav-inner{ display:flex; align-items:center; justify-content:space-between; }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .brand .mark{
+    font-family:'Anton',sans-serif; font-size:1.05rem; letter-spacing:0.03em; line-height:1;
+  }
+  .brand .mark small{ display:block; font-family:'Archivo',sans-serif; font-weight:700; font-size:0.58rem; letter-spacing:0.3em; color:var(--gold-bright); margin-top:4px; }
+  .nav-links{ display:flex; align-items:center; gap:34px; }
+  .nav-links a{
+    font-size:0.82rem; text-transform:uppercase; letter-spacing:0.08em; font-weight:600;
+    position:relative; padding:4px 0; color:var(--cream-dim);
+    transition:color 0.3s var(--ease);
+  }
+  .nav-links a::after{
+    content:''; position:absolute; left:0; bottom:-2px; width:0; height:2px; background:var(--red);
+    transition:width 0.35s var(--ease-out);
+  }
+  .nav-links a:hover{ color:var(--cream); }
+  .nav-links a:hover::after{ width:100%; }
+  .nav-cta{
+    background:var(--red); color:var(--cream); padding:11px 22px; font-size:0.78rem;
+    text-transform:uppercase; letter-spacing:0.1em; font-weight:700; border:1px solid var(--red);
+    transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1), background 0.3s var(--ease), color 0.3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .nav-cta:hover{ background:transparent; color:var(--cream); border-color:var(--cream); transform:translateY(-3px); box-shadow:0 12px 24px -10px rgba(193,57,43,0.6); }
+  .hamburger{
+    display:none; flex-direction:column; gap:5px; width:30px; background:none; border:none; padding:6px; z-index:1200;
+  }
+  .hamburger span{ width:100%; height:2px; background:var(--cream); transition:transform .4s var(--ease), opacity .3s var(--ease); }
+  .hamburger.active span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+  .hamburger.active span:nth-child(2){ opacity:0; }
+  .hamburger.active span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+
+  .mobile-menu{
+    position:fixed; inset:0; background:var(--ink-2); z-index:1100;
+    display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:26px; padding:10vw 8vw;
+    transform:translateX(100%); visibility:hidden;
+  }
+  .mobile-menu a{ font-family:'Anton',sans-serif; font-size:2.2rem; letter-spacing:0.01em; color:var(--cream); }
+  .mobile-menu .mob-cta{ margin-top:20px; background:var(--red); color:var(--cream); padding:14px 26px; font-family:'Archivo',sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; font-size:0.85rem; }
+
+  /* ===== Buttons ===== */
+  .btn{
+    display:inline-flex; align-items:center; gap:10px; padding:16px 30px;
+    font-size:0.82rem; text-transform:uppercase; letter-spacing:0.1em; font-weight:700;
+    border:2px solid var(--red); background:var(--red); color:var(--cream);
+    transition:transform .4s cubic-bezier(0.34,1.56,0.64,1), background .35s var(--ease), color .35s var(--ease), box-shadow .35s var(--ease), border-color .35s var(--ease);
+  }
+  .btn:hover{ transform:translateY(-4px); background:transparent; color:var(--cream); box-shadow:0 16px 30px -12px rgba(193,57,43,0.55); }
+  .btn.ghost{ background:transparent; color:var(--cream); border-color:var(--line); }
+  .btn.ghost:hover{ border-color:var(--gold-bright); background:rgba(203,154,59,0.08); box-shadow:0 16px 30px -12px rgba(203,154,59,0.35); }
+  .btn.on-light{ border-color:var(--ink); background:var(--ink); color:var(--cream); }
+  .btn.on-light:hover{ background:transparent; color:var(--ink); border-color:var(--ink); box-shadow:none; }
+
+  /* ===== Hero ===== */
+  .hero{
+    min-height:100vh; display:flex; align-items:flex-end; position:relative; overflow:hidden;
+    padding-top:140px;
+  }
+  .hero-bg{ position:absolute; inset:-8% -2% -2% -2%; z-index:0; }
+  .hero-bg img{ width:100%; height:100%; object-fit:cover; filter:grayscale(35%) contrast(1.08) brightness(0.55); }
+  .hero-bg::after{
+    content:''; position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(20,17,13,0.55) 0%, rgba(20,17,13,0.35) 40%, rgba(20,17,13,0.95) 92%),
+               linear-gradient(90deg, rgba(20,17,13,0.75) 0%, rgba(20,17,13,0.1) 55%);
+  }
+  .hero-content{ position:relative; z-index:2; padding-bottom:9vh; width:100%; }
+  .hero-title{
+    font-size:clamp(3rem,9.2vw,7.6rem); line-height:0.92; letter-spacing:0.005em;
+    text-transform:uppercase; margin:18px 0 26px;
+  }
+  .hero-title .line{ overflow:hidden; display:block; }
+  .hero-title .line span{ display:inline-block; will-change:transform; }
+  .hero-title .accent{ color:var(--red); }
+  .hero-sub{ max-width:520px; font-size:1.05rem; color:var(--cream-dim); margin-bottom:34px; }
+  .hero-ctas{ display:flex; gap:18px; flex-wrap:wrap; }
+  .hero-meta{
+    display:flex; gap:40px; margin-top:56px; flex-wrap:wrap; padding-top:28px; border-top:1px solid var(--line);
+  }
+  .hero-meta div b{ display:block; font-family:'Anton',sans-serif; font-size:1.4rem; color:var(--gold-bright); }
+  .hero-meta div span{ font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--cream-dim); }
+  .scroll-cue{
+    position:absolute; right:6vw; bottom:6vh; z-index:2; writing-mode:vertical-rl;
+    font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--cream-dim);
+    display:flex; align-items:center; gap:14px;
+  }
+  .scroll-cue::after{ content:''; width:1px; height:60px; background:var(--cream-dim); display:block; }
+
+  /* ===== Stats / parallax ===== */
+  .stats{
+    padding:0; position:relative; overflow:hidden; min-height:60vh; display:flex; align-items:center;
+  }
+  .stats-bg{ position:absolute; inset:-15% 0 -15% 0; z-index:0; will-change:transform; }
+  .stats-bg img{ width:100%; height:100%; object-fit:cover; filter:grayscale(70%) brightness(0.28); }
+  .stats-bg::after{ content:''; position:absolute; inset:0; background:rgba(20,17,13,0.55); }
+  .stats-inner{ position:relative; z-index:1; width:100%; padding:12vh 0; }
+  .stats-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:30px; }
+  .stat-item{ text-align:left; border-left:2px solid var(--red); padding-left:18px; }
+  .stat-num{ font-family:'Anton',sans-serif; font-size:clamp(2.2rem,4.4vw,3.6rem); color:var(--cream); line-height:1; }
+  .stat-num .suffix{ color:var(--gold-bright); }
+  .stat-label{ margin-top:10px; font-size:0.76rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--cream-dim); }
+
+  /* ===== Section heads ===== */
+  .section-head{ max-width:640px; margin-bottom:56px; }
+  .section-head h2{ font-size:clamp(2.2rem,5vw,3.6rem); margin-top:14px; text-transform:uppercase; line-height:0.98; }
+  .section-head p{ margin-top:18px; color:var(--cream-dim); font-size:1.02rem; max-width:520px; }
+  .section-pad{ padding:130px 0; }
+
+  /* ===== About ===== */
+  .about{ background:var(--ink); }
+  .about-grid{ display:grid; grid-template-columns:0.85fr 1.15fr; gap:70px; align-items:center; }
+  .about-media{ position:relative; }
+  .about-media .frame{ position:relative; border:1px solid var(--line); padding:14px; }
+  .about-media img{ width:100%; height:520px; object-fit:cover; filter:sepia(15%) saturate(85%) brightness(0.85); }
+  .about-media .tag{
+    position:absolute; bottom:-26px; left:-26px; background:var(--red); color:var(--cream);
+    padding:18px 22px; font-family:'Anton',sans-serif; font-size:1.4rem; line-height:1; text-transform:uppercase;
+    box-shadow:var(--shadow); max-width:200px;
+  }
+  .about-media .tag small{ display:block; font-family:'Archivo',sans-serif; font-weight:600; font-size:0.62rem; letter-spacing:0.14em; margin-top:6px; color:rgba(242,232,213,0.85); }
+  .about-copy p{ color:var(--cream-dim); font-size:1.04rem; margin-bottom:20px; }
+  .about-copy p.lede{ color:var(--cream); font-size:1.2rem; font-weight:500; }
+  .about-list{ margin-top:28px; display:grid; grid-template-columns:1fr 1fr; gap:16px 24px; }
+  .about-list li{ display:flex; gap:10px; align-items:flex-start; font-size:0.92rem; color:var(--cream-dim); }
+  .about-list li::before{ content:'—'; color:var(--gold-bright); flex-shrink:0; }
+
+  /* ===== Services ===== */
+  .services{ background:var(--ink-2); }
+  .svc-list{ border-top:1px solid var(--line); }
+  .svc-row{
+    display:grid; grid-template-columns:56px 1.5fr auto auto; gap:24px; align-items:center;
+    padding:26px 0; border-bottom:1px solid var(--line); transition:background .3s var(--ease), padding-left .3s var(--ease);
+  }
+  .svc-row:hover{ background:rgba(193,57,43,0.06); padding-left:14px; }
+  .svc-idx{ font-family:'Anton',sans-serif; color:var(--red); font-size:1.1rem; }
+  .svc-name{ font-family:'Anton',sans-serif; font-size:1.3rem; text-transform:uppercase; letter-spacing:0.01em; }
+  .svc-desc{ display:block; font-family:'Archivo',sans-serif; font-weight:400; font-size:0.88rem; color:var(--cream-dim); text-transform:none; letter-spacing:0; margin-top:6px; max-width:440px; }
+  .svc-time{ font-size:0.78rem; color:var(--cream-dim); text-transform:uppercase; letter-spacing:0.08em; white-space:nowrap; }
+  .svc-price{ font-family:'Anton',sans-serif; font-size:1.5rem; color:var(--gold-bright); white-space:nowrap; }
+  .services-note{ margin-top:34px; color:var(--cream-dim); font-size:0.9rem; }
+
+  /* ===== Gallery ===== */
+  .gallery{ background:var(--ink); }
+  .gal-grid{ display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:220px; gap:14px; }
+  .gal-item{ position:relative; overflow:hidden; }
+  .gal-item:nth-child(1){ grid-column:span 2; grid-row:span 2; }
+  .gal-item:nth-child(4){ grid-row:span 2; }
+  .gal-item:nth-child(6){ grid-column:span 2; }
+  .gal-item img{ width:100%; height:100%; object-fit:cover; transition:transform .8s var(--ease-out), filter .5s var(--ease); filter:grayscale(30%) brightness(0.82); }
+  .gal-item:hover img{ transform:scale(1.08); filter:grayscale(0%) brightness(0.95); }
+  .gal-cap{
+    position:absolute; left:0; right:0; bottom:0; padding:18px; z-index:2;
+    background:linear-gradient(180deg, transparent, rgba(20,17,13,0.92));
+    opacity:0; transform:translateY(10px); transition:opacity .4s var(--ease), transform .4s var(--ease);
+  }
+  .gal-item:hover .gal-cap{ opacity:1; transform:translateY(0); }
+  .gal-cap span{ font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--gold-bright); font-weight:700; }
+
+  /* ===== Barbers ===== */
+  .barbers{ background:var(--ink-2); }
+  .barber-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; }
+  .barber-card{ position:relative; }
+  .barber-photo{ position:relative; overflow:hidden; height:400px; }
+  .barber-photo img{ width:100%; height:100%; object-fit:cover; filter:grayscale(55%) brightness(0.82); transition:filter .5s var(--ease), transform .6s var(--ease-out); }
+  .barber-card:hover .barber-photo img{ filter:grayscale(0%) brightness(1); transform:scale(1.04); }
+  .barber-photo::after{ content:''; position:absolute; left:0; right:0; bottom:0; height:60%; background:linear-gradient(180deg,transparent,rgba(20,17,13,0.9)); }
+  .barber-info{ padding:20px 4px 0; }
+  .barber-info h3{ font-size:1.5rem; text-transform:uppercase; }
+  .barber-role{ color:var(--gold-bright); font-size:0.74rem; text-transform:uppercase; letter-spacing:0.12em; font-weight:700; margin:6px 0 14px; }
+  .barber-info p{ color:var(--cream-dim); font-size:0.92rem; }
+
+  /* ===== Testimonials ===== */
+  .testimonials{ background:var(--ink); position:relative; overflow:hidden; }
+  .test-bg{ position:absolute; inset:-15% 0; z-index:0; will-change:transform; opacity:0.18; }
+  .test-bg img{ width:100%; height:100%; object-fit:cover; filter:grayscale(100%); }
+  .test-grid{ position:relative; z-index:1; display:grid; grid-template-columns:repeat(3,1fr); gap:26px; }
+  .test-card{
+    background:var(--ink-2); border:1px solid var(--line); padding:34px 28px; display:flex; flex-direction:column; gap:20px;
+  }
+  .stars{ color:var(--gold-bright); letter-spacing:3px; font-size:0.95rem; }
+  .test-quote{ font-size:1.02rem; color:var(--cream); flex-grow:1; }
+  .test-person{ display:flex; align-items:center; gap:14px; padding-top:16px; border-top:1px solid var(--line); }
+  .test-person img{ width:46px; height:46px; border-radius:50%; object-fit:cover; filter:grayscale(30%); }
+  .test-person b{ display:block; font-size:0.9rem; }
+  .test-person span{ font-size:0.76rem; color:var(--cream-dim); }
+
+  /* ===== FAQ ===== */
+  .faq{ background:var(--ink-2); }
+  .faq-wrap{ max-width:820px; margin:0 auto; }
+  .faq-item{ border-bottom:1px solid var(--line); }
+  .faq-q{
+    width:100%; background:none; border:none; color:var(--cream); text-align:left;
+    padding:26px 0; display:flex; justify-content:space-between; align-items:center; gap:20px;
+    font-family:'Anton',sans-serif; font-size:1.15rem; letter-spacing:0.01em; text-transform:uppercase;
+  }
+  .faq-q .plus{ font-family:'Archivo',sans-serif; font-size:1.6rem; color:var(--red); transition:transform .4s var(--ease); flex-shrink:0; font-weight:400; }
+  .faq-item.open .plus{ transform:rotate(45deg); }
+  .faq-a{ max-height:0; overflow:hidden; transition:max-height .5s var(--ease); }
+  .faq-a p{ padding:0 0 26px; color:var(--cream-dim); max-width:640px; font-size:0.96rem; }
+
+  /* ===== Contact ===== */
+  .contact{ background:var(--ink); }
+  .contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:70px; }
+  .contact-info h3{ font-size:1.6rem; text-transform:uppercase; margin-bottom:20px; }
+  .info-line{ display:flex; gap:14px; padding:16px 0; border-bottom:1px solid var(--line); }
+  .info-line b{ display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--gold-bright); margin-bottom:4px; }
+  .info-line a, .info-line span{ color:var(--cream-dim); font-size:0.96rem; }
+  .info-line a:hover{ color:var(--cream); }
+  .quick-actions{ display:flex; gap:14px; margin-top:26px; flex-wrap:wrap; }
+  .btn.whatsapp{ border-color:#3fae57; background:#3fae57; }
+  .btn.whatsapp:hover{ background:transparent; color:var(--cream); box-shadow:0 16px 30px -12px rgba(63,174,87,0.5); }
+  .map-embed{ margin-top:28px; border:1px solid var(--line); height:220px; overflow:hidden; filter:grayscale(45%) contrast(1.1); }
+  .map-embed iframe{ width:100%; height:100%; border:0; }
+
+  .form-panel{ background:var(--ink-2); border:1px solid var(--line); padding:40px; }
+  .form-panel h3{ font-size:1.4rem; text-transform:uppercase; margin-bottom:6px; }
+  .form-panel .sub{ color:var(--cream-dim); font-size:0.9rem; margin-bottom:26px; display:block; }
+  .field{ margin-bottom:20px; position:relative; }
+  .field label{ display:block; font-size:0.7rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--cream-dim); margin-bottom:8px; }
+  .field input, .field select, .field textarea{
+    width:100%; background:var(--ink); border:1px solid var(--line); color:var(--cream);
+    padding:13px 14px; font-family:'Archivo',sans-serif; font-size:0.95rem; transition:border-color .3s var(--ease);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{ outline:none; border-color:var(--red); }
+  .field textarea{ resize:vertical; min-height:100px; }
+  .field .err{ font-size:0.74rem; color:var(--red); margin-top:6px; display:none; }
+  .field.invalid input, .field.invalid select, .field.invalid textarea{ border-color:var(--red); }
+  .field.invalid .err{ display:block; }
+  .form-row{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  .form-submit{ width:100%; justify-content:center; border:none; }
+  .form-success{ display:none; text-align:center; padding:30px 0; }
+  .form-success.show{ display:block; }
+  .form-success .stars{ margin-bottom:10px; }
+
+  /* ===== Footer ===== */
+  footer{ background:var(--ink-2); border-top:1px solid var(--line); padding:60px 0 26px; }
+  .foot-top{ display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:50px; margin-bottom:50px; }
+  .foot-brand .mark{ font-family:'Anton',sans-serif; font-size:1.6rem; text-transform:uppercase; }
+  .foot-brand p{ color:var(--cream-dim); font-size:0.92rem; margin-top:14px; max-width:320px; }
+  .foot-social{ display:flex; gap:12px; margin-top:20px; }
+  .foot-social a{ width:38px; height:38px; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; transition:border-color .3s var(--ease), background .3s var(--ease); }
+  .foot-social a:hover{ border-color:var(--gold-bright); background:rgba(203,154,59,0.1); }
+  .foot-col h4{ font-family:'Archivo',sans-serif; font-weight:700; font-size:0.76rem; text-transform:uppercase; letter-spacing:0.12em; color:var(--gold-bright); margin-bottom:18px; }
+  .foot-col li{ margin-bottom:12px; }
+  .foot-col a{ color:var(--cream-dim); font-size:0.92rem; transition:color .3s var(--ease); }
+  .foot-col a:hover{ color:var(--cream); }
+  .foot-bottom{ display:flex; justify-content:space-between; align-items:center; padding-top:26px; border-top:1px solid var(--line); flex-wrap:wrap; gap:12px; }
+  .foot-bottom p{ font-size:0.8rem; color:var(--cream-dim); }
+
+  /* ===== Reveal utility ===== */
+  .reveal{ opacity:0; transform:translateY(50px); }
+  .reveal-fade{ opacity:0; }
+
+  /* ===== Responsive ===== */
+  @media (max-width:1024px){
+    .nav-links{ display:none; }
+    .hamburger{ display:flex; }
+    .about-grid{ grid-template-columns:1fr; }
+    .about-media img{ height:380px; }
+    .stats-grid{ grid-template-columns:repeat(2,1fr); row-gap:40px; }
+    .gal-grid{ grid-template-columns:repeat(2,1fr); grid-auto-rows:180px; }
+    .barber-grid{ grid-template-columns:repeat(3,1fr); gap:18px; }
+    .test-grid{ grid-template-columns:1fr; }
+    .contact-grid{ grid-template-columns:1fr; gap:50px; }
+    .foot-top{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:720px){
+    .section-pad{ padding:90px 0; }
+    .hero{ padding-top:110px; }
+    .hero-meta{ gap:26px; }
+    .svc-row{ grid-template-columns:32px 1fr; row-gap:8px; }
+    .svc-time{ display:none; }
+    .svc-price{ grid-column:2; }
+    .barber-grid{ grid-template-columns:1fr; }
+    .barber-photo{ height:340px; }
+    .gal-grid{ grid-template-columns:1fr 1fr; grid-auto-rows:150px; }
+    .gal-item:nth-child(1){ grid-column:span 2; grid-row:span 1; }
+    .gal-item:nth-child(4){ grid-row:span 1; }
+    .foot-top{ grid-template-columns:1fr; gap:34px; }
+    .form-row{ grid-template-columns:1fr; }
+    .form-panel{ padding:28px 22px; }
+    .about-media .tag{ left:0; }
+    .scroll-cue{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ============ PRELOADER ============ -->
+<div id="preloader">
+  <div class="pre-mark">THE CORNER<br><span>BARBERSHOP</span></div>
+  <div class="pre-bar"><i id="preBarFill"></i></div>
+  <div class="pre-pct"><span id="prePct">0</span>% — Sharpening The Clippers</div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="siteNav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">
+      <span class="mark">THE CORNER<small>BARBERSHOP &nbsp;•&nbsp; LA PUENTE</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#barbers">Barbers</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">Book Now</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#barbers">Barbers</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact" class="mob-cta">Book Now</a>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=80" alt="Barber giving a precise skin fade haircut inside The Corner Barbershop" loading="eager">
+    </div>
+    <div class="wrap hero-content">
+      <span class="eyebrow">La Puente's Corner Since Day One</span>
+      <h1 class="hero-title">
+        <span class="line"><span>PRECISION CUTS.</span></span>
+        <span class="line"><span class="accent">HOMETOWN ROOTS.</span></span>
+      </h1>
+      <p class="hero-sub">Family-owned on the corner of Amar Rd, we've kept La Puente sharp with clean fades, razor lineups and hot towel shaves — no appointment necessary, just walk in.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn">Book Your Cut</a>
+        <a href="tel:+16265550142" class="btn ghost">Call (626) 555-0142</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>15+ Yrs</b><span>On The Corner</span></div>
+        <div><b>4.9★</b><span>212 Google Reviews</span></div>
+        <div><b>6 Days</b><span>Walk-Ins Welcome</span></div>
+      </div>
+    </div>
+    <span class="scroll-cue">Scroll</span>
+  </section>
+
+  <!-- ============ STATS / PARALLAX ============ -->
+  <section class="stats" data-parallax>
+    <div class="stats-bg" data-speed="0.35">
+      <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1800&q=80" alt="Interior of The Corner Barbershop with vintage barber chairs" loading="lazy">
+    </div>
+    <div class="wrap stats-inner">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-num"><span class="count" data-target="15">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">Years On Amar Rd</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num"><span class="count" data-target="30000">0</span><span class="suffix">+</span></div>
+          <div class="stat-label">Fades Cut</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num"><span class="count" data-target="3">0</span><span class="suffix"> Chairs</span></div>
+          <div class="stat-label">Always Ready</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num"><span class="count" data-target="98">0</span><span class="suffix">%</span></div>
+          <div class="stat-label">Repeat Clients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about section-pad" id="about">
+    <div class="wrap about-grid">
+      <div class="about-media reveal">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=80" alt="Barber sweeping hair clippings on the shop floor at The Corner Barbershop" loading="lazy">
+        </div>
+        <div class="tag">EST. 2011<small>Corner of Amar Rd</small></div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow reveal">Our Story</span>
+        <h2 class="reveal" style="font-size:clamp(2rem,4.4vw,3.2rem); text-transform:uppercase; margin:16px 0 24px;">A Barbershop Built By The Block</h2>
+        <p class="lede reveal">The Corner Barbershop opened with one chair, one clipper, and a promise: every client leaves sharper than they walked in.</p>
+        <p class="reveal">Fifteen years and three barbers later, we're still doing things the old-school way — straight razor lineups, steaming hot towels, and conversation that doesn't quit until the cape comes off. We've cut hair for first days of school, first job interviews, weddings, and everything in between. This is more than a haircut. It's where La Puente comes to get right.</p>
+        <ul class="about-list reveal">
+          <li>Walk-ins always welcome, no appointment required</li>
+          <li>Free lineup touch-up within 3 days of your cut</li>
+          <li>Kids, senior & military discounts every day</li>
+          <li>Cash, card, Apple Pay & Cash App accepted</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section-pad" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">Services & Pricing</span>
+        <h2 class="reveal">Every Cut, Done Right</h2>
+        <p class="reveal">No rushing, no guessing. Every service ends with a mirror check, a hot towel neck wipe, and a lineup you'll want to show off.</p>
+      </div>
+      <div class="svc-list reveal">
+        <div class="svc-row">
+          <span class="svc-idx">01</span>
+          <span class="svc-name">Signature Fade<span class="svc-desc">Skin, taper, or blowout fade finished with a razor-sharp lineup.</span></span>
+          <span class="svc-time">35 min</span>
+          <span class="svc-price">$35</span>
+        </div>
+        <div class="svc-row">
+          <span class="svc-idx">02</span>
+          <span class="svc-name">Classic Cut & Style<span class="svc-desc">Scissor-over-comb cut, styled and finished to fit your face.</span></span>
+          <span class="svc-time">30 min</span>
+          <span class="svc-price">$30</span>
+        </div>
+        <div class="svc-row">
+          <span class="svc-idx">03</span>
+          <span class="svc-name">Beard Trim & Line-Up<span class="svc-desc">Shape, trim and sharp edges with hot towel finish.</span></span>
+          <span class="svc-time">20 min</span>
+          <span class="svc-price">$20</span>
+        </div>
+        <div class="svc-row">
+          <span class="svc-idx">04</span>
+          <span class="svc-name">Hot Towel Shave<span class="svc-desc">Straight razor shave with hot towel steam and finishing balm.</span></span>
+          <span class="svc-time">35 min</span>
+          <span class="svc-price">$35</span>
+        </div>
+        <div class="svc-row">
+          <span class="svc-idx">05</span>
+          <span class="svc-name">Cut + Beard Combo<span class="svc-desc">Our most-booked service — full haircut paired with a beard sculpt.</span></span>
+          <span class="svc-time">50 min</span>
+          <span class="svc-price">$50</span>
+        </div>
+        <div class="svc-row">
+          <span class="svc-idx">06</span>
+          <span class="svc-name">Kids Cut (12 & Under)<span class="svc-desc">Patient barbers, cartoons on the TV, lollipop on the way out.</span></span>
+          <span class="svc-time">25 min</span>
+          <span class="svc-price">$25</span>
+        </div>
+        <div class="svc-row">
+          <span class="svc-idx">07</span>
+          <span class="svc-name">Senior Cut (65+)<span class="svc-desc">Classic cuts at a price that respects our longtime regulars.</span></span>
+          <span class="svc-time">25 min</span>
+          <span class="svc-price">$22</span>
+        </div>
+        <div class="svc-row">
+          <span class="svc-idx">08</span>
+          <span class="svc-name">Hair Design / Line Art<span class="svc-desc">Custom parts, part lines or freehand designs — add-on to any cut.</span></span>
+          <span class="svc-time">15 min</span>
+          <span class="svc-price">+$15</span>
+        </div>
+      </div>
+      <p class="services-note reveal">Prices reflect standard service. Extra-long or extra-thick hair may carry a small add-on, quoted before we ever touch the clippers.</p>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="gallery section-pad" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">Fresh Off The Chair</span>
+        <h2 class="reveal">Work That Speaks For Itself</h2>
+        <p class="reveal">A look inside the shop and a few of the cuts that walked out our door this month.</p>
+      </div>
+      <div class="gal-grid reveal">
+        <div class="gal-item">
+          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=80" alt="Clean skin fade with sharp lineup at The Corner Barbershop" loading="lazy">
+          <div class="gal-cap"><span>Skin Fade & Lineup</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80" alt="Barber trimming and sculpting a client's beard" loading="lazy">
+          <div class="gal-cap"><span>Beard Sculpt</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="https://images.unsplash.com/photo-1587909209111-5097ee578ec3?auto=format&fit=crop&w=800&q=80" alt="Row of vintage barber chairs inside The Corner Barbershop" loading="lazy">
+          <div class="gal-cap"><span>The Shop Floor</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=800&q=80" alt="Barber tools and clippers laid out on the station" loading="lazy">
+          <div class="gal-cap"><span>Tools Of The Trade</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80" alt="Barbershop interior with checkered floor and waiting area" loading="lazy">
+          <div class="gal-cap"><span>Walk-In Lounge</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80" alt="Barber finishing a fresh taper haircut" loading="lazy">
+          <div class="gal-cap"><span>Taper In Progress</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BARBERS ============ -->
+  <section class="barbers section-pad" id="barbers">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">Meet The Chairs</span>
+        <h2 class="reveal">Three Barbers, One Standard</h2>
+        <p class="reveal">Every barber on our floor trained under the same rule: no one leaves the chair until the lineup is right.</p>
+      </div>
+      <div class="barber-grid">
+        <div class="barber-card reveal">
+          <div class="barber-photo">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="Danny Ramirez, owner and master barber at The Corner Barbershop" loading="lazy">
+          </div>
+          <div class="barber-info">
+            <h3>Danny "Dee" Ramirez</h3>
+            <div class="barber-role">Owner & Master Barber</div>
+            <p>15 years behind the chair. Dee opened The Corner to bring real barbershop culture back to Amar Rd — fades and straight razor shaves are his specialty.</p>
+          </div>
+        </div>
+        <div class="barber-card reveal">
+          <div class="barber-photo">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80" alt="Marcus Villanueva, senior barber at The Corner Barbershop" loading="lazy">
+          </div>
+          <div class="barber-info">
+            <h3>Marcus Villanueva</h3>
+            <div class="barber-role">Senior Barber</div>
+            <p>Sharp lineups and textured crops. Marcus has built a client list three generations deep — grandpas, dads and sons all sit in his chair.</p>
+          </div>
+        </div>
+        <div class="barber-card reveal">
+          <div class="barber-photo">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80" alt="Ray Ochoa, barber at The Corner Barbershop" loading="lazy">
+          </div>
+          <div class="barber-info">
+            <h3>Ray Ochoa</h3>
+            <div class="barber-role">Barber</div>
+            <p>The shop's go-to for kids cuts and creative hair designs. Patient with the wiggly ones, precise with the line art.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials section-pad" id="reviews" data-parallax>
+    <div class="test-bg" data-speed="0.25">
+      <img src="https://images.unsplash.com/photo-1521490878406-04d76ee5c3a0?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy">
+    </div>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">What The Block Says</span>
+        <h2 class="reveal">4.9 Stars, 212 Reviews</h2>
+      </div>
+      <div class="test-grid">
+        <div class="test-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="test-quote">"Been coming here since I was 12, now I bring my own son. Dee still remembers everyone's fade — that's real loyalty."</p>
+          <div class="test-person">
+            <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=100&q=80" alt="Michael T., customer" loading="lazy">
+            <div><b>Michael T.</b><span>Regular since 2014</span></div>
+          </div>
+        </div>
+        <div class="test-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="test-quote">"Best hot towel shave in the SGV, hands down. Clean shop, no rushing, real barbers who actually listen."</p>
+          <div class="test-person">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=80" alt="Carlos R., customer" loading="lazy">
+            <div><b>Carlos R.</b><span>Google Review</span></div>
+          </div>
+        </div>
+        <div class="test-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="test-quote">"Walked in nervous about a bald fade, walked out looking like a new man. This is THE spot in La Puente."</p>
+          <div class="test-person">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=100&q=80" alt="Jordan L., customer" loading="lazy">
+            <div><b>Jordan L.</b><span>Yelp Review</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq section-pad" id="faq">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto; margin-right:auto; text-align:center;">
+        <span class="eyebrow reveal" style="justify-content:center;">Questions</span>
+        <h2 class="reveal">Good To Know</h2>
+      </div>
+      <div class="faq-wrap reveal">
+        <div class="faq-item">
+          <button class="faq-q">Do I need an appointment?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Walk-ins are always welcome. If you want to guarantee your barber and skip the wait, call ahead or send us a message through the contact form.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What payment methods do you accept?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Cash, all major credit and debit cards, Apple Pay, and Cash App. No checks, please.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you cut kids' hair?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Absolutely — we offer a dedicated kids cut for ages 12 and under, and our chairs are patient with the wiggly ones.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How long does a haircut take?<span class="plus">+</span></button>
+          <div class="faq-a"><p>A standard cut runs about 30-40 minutes. Combo services with a beard trim or hot towel shave run closer to an hour, especially on busy Saturdays.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you offer touch-ups?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Yes — if your lineup grows out early, swing by within 3 days of your original cut for a free touch-up, no charge.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Is parking available?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Free street parking along Amar Rd, plus a small lot right next door to the shop.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact section-pad" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow reveal">Get In Touch</span>
+        <h2 class="reveal">Come Sit In The Chair</h2>
+        <p class="reveal">Walk-ins welcome six days a week. Prefer to plan ahead? Call, WhatsApp, or send us your info below.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>The Corner Barbershop</h3>
+          <div class="info-line">
+            <div><b>Address</b><a href="https://www.google.com/maps?q=15552+Amar+Rd,+La+Puente,+CA+91744" target="_blank" rel="noopener">15552 Amar Rd, La Puente, CA 91744</a></div>
+          </div>
+          <div class="info-line">
+            <div><b>Phone</b><a href="tel:+16265550142">(626) 555-0142</a></div>
+          </div>
+          <div class="info-line">
+            <div><b>Hours</b><span>Mon – Sat: 9:00 AM – 7:00 PM<br>Sunday: Closed</span></div>
+          </div>
+          <div class="quick-actions">
+            <a href="tel:+16265550142" class="btn on-light">Call Now</a>
+            <a href="https://wa.me/16265550142?text=Hi%20The%20Corner%20Barbershop%2C%20I%27d%20like%20to%20come%20in%20for%20a%20cut" target="_blank" rel="noopener" class="btn whatsapp">WhatsApp Us</a>
+          </div>
+          <div class="map-embed">
+            <iframe src="https://www.google.com/maps?q=15552+Amar+Rd,+La+Puente,+CA+91744&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to The Corner Barbershop"></iframe>
+          </div>
+        </div>
+
+        <div class="form-panel reveal">
+          <h3>Reserve Your Spot</h3>
+          <span class="sub">We'll text or call to confirm your time.</span>
+          <form id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="field" data-field="name">
+                <label for="fName">Full Name</label>
+                <input type="text" id="fName" name="name" placeholder="Juan Pérez">
+                <span class="err">Please enter your name.</span>
+              </div>
+              <div class="field" data-field="phone">
+                <label for="fPhone">Phone Number</label>
+                <input type="tel" id="fPhone" name="phone" placeholder="(626) 555-0100">
+                <span class="err">Please enter a valid phone number.</span>
+              </div>
+            </div>
+            <div class="field" data-field="service">
+              <label for="fService">Service</label>
+              <select id="fService" name="service">
+                <option value="">Select a service</option>
+                <option>Signature Fade — $35</option>
+                <option>Classic Cut & Style — $30</option>
+                <option>Beard Trim & Line-Up — $20</option>
+                <option>Hot Towel Shave — $35</option>
+                <option>Cut + Beard Combo — $50</option>
+                <option>Kids Cut — $25</option>
+                <option>Senior Cut — $22</option>
+              </select>
+              <span class="err">Please choose a service.</span>
+            </div>
+            <div class="field" data-field="message">
+              <label for="fMessage">Preferred Day & Time (optional)</label>
+              <textarea id="fMessage" name="message" placeholder="e.g. Saturday afternoon, any barber"></textarea>
+            </div>
+            <button type="submit" class="btn form-submit">Request My Spot</button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="stars">★★★★★</div>
+            <h3 style="font-size:1.3rem;">You're On The Books</h3>
+            <p style="color:var(--cream-dim); margin-top:10px;">Thanks — we'll reach out shortly to confirm your visit. See you on the corner.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="stripe-rule" style="margin-bottom:50px;"></div>
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="mark">THE CORNER<br>BARBERSHOP</div>
+        <p>15552 Amar Rd, La Puente, CA 91744. Family-owned since 2011 — fades, lineups, and hot towel shaves done the old-school way.</p>
+        <div class="foot-social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+          <a href="https://wa.me/16265550142" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#barbers">Barbers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="tel:+16265550142">(626) 555-0142</a></li>
+          <li><a href="https://www.google.com/maps?q=15552+Amar+Rd,+La+Puente,+CA+91744" target="_blank" rel="noopener">15552 Amar Rd, La Puente, CA</a></li>
+          <li><span style="color:var(--cream-dim); font-size:0.92rem;">Mon–Sat, 9AM–7PM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 The Corner Barbershop. Crafted with pride on Amar Rd.</p>
+      <p>Site by The Corner Barbershop</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+  gsap.registerPlugin(ScrollTrigger);
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Preloader ---------- */
+  var pct = { v: 0 };
+  var barFill = document.getElementById('preBarFill');
+  var preText = document.getElementById('prePct');
+  var preloader = document.getElementById('preloader');
+
+  gsap.to(pct, {
+    v: 100, duration: 1.6, ease: 'power2.inOut',
+    onUpdate: function(){
+      var val = Math.round(pct.v);
+      barFill.style.width = val + '%';
+      preText.textContent = val;
+    },
+    onComplete: initSite
+  });
+
+  function initSite(){
+    var tl = gsap.timeline({ onComplete: startPageAnimations });
+    tl.to(preloader, { yPercent: -100, duration: 0.9, ease: 'power3.inOut', delay: 0.15 })
+      .set(preloader, { display: 'none' });
+  }
+
+  /* ---------- Lenis smooth scroll ---------- */
+  var lenis;
+  function startPageAnimations(){
+    if(!reducedMotion && window.Lenis){
+      lenis = new Lenis({ duration: 1.1, easing: function(t){ return Math.min(1, 1.001 - Math.pow(2, -10 * t)); } });
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
+      gsap.ticker.lagSmoothing(0);
+    }
+
+    heroReveal();
+    scrollReveals();
+    parallaxSections();
+    countUps();
+    ScrollTrigger.refresh();
+  }
+
+  /* ---------- Hero staggered reveal ---------- */
+  function heroReveal(){
+    var tl = gsap.timeline({ delay: 0.1 });
+    tl.from('.eyebrow', { opacity: 0, y: 20, duration: 0.7, ease: 'power3.out' })
+      .from('.hero-title .line span', { yPercent: 120, duration: 0.9, ease: 'power4.out', stagger: 0.12 }, '-=0.4')
+      .from('.hero-sub', { opacity: 0, y: 24, duration: 0.7, ease: 'power3.out' }, '-=0.35')
+      .from('.hero-ctas .btn', { opacity: 0, y: 20, duration: 0.6, stagger: 0.12, ease: 'power3.out' }, '-=0.3')
+      .from('.hero-meta > div', { opacity: 0, y: 16, duration: 0.6, stagger: 0.1, ease: 'power3.out' }, '-=0.25')
+      .from('.scroll-cue', { opacity: 0, duration: 0.6 }, '-=0.2');
+  }
+
+  /* ---------- Scroll-triggered reveals ---------- */
+  function scrollReveals(){
+    gsap.utils.toArray('.reveal').forEach(function(el){
+      gsap.fromTo(el, { opacity: 0, y: 50 }, {
+        opacity: 1, y: 0, duration: 0.9, ease: 'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', once: true }
+      });
+    });
+
+    gsap.utils.toArray('.svc-row').forEach(function(row, i){
+      gsap.fromTo(row, { opacity: 0, x: -30 }, {
+        opacity: 1, x: 0, duration: 0.7, ease: 'power3.out', delay: (i % 8) * 0.04,
+        scrollTrigger: { trigger: row, start: 'top 92%', once: true }
+      });
+    });
+
+    gsap.utils.toArray('.gal-item').forEach(function(item, i){
+      gsap.fromTo(item, { opacity: 0, y: 40, scale: 0.96 }, {
+        opacity: 1, y: 0, scale: 1, duration: 0.8, ease: 'power3.out', delay: (i % 6) * 0.06,
+        scrollTrigger: { trigger: item, start: 'top 92%', once: true }
+      });
+    });
+
+    gsap.utils.toArray('.barber-card').forEach(function(card, i){
+      gsap.fromTo(card, { opacity: 0, y: 50 }, {
+        opacity: 1, y: 0, duration: 0.8, ease: 'power3.out', delay: (i % 3) * 0.12,
+        scrollTrigger: { trigger: card, start: 'top 90%', once: true }
+      });
+    });
+
+    gsap.utils.toArray('.test-card').forEach(function(card, i){
+      gsap.fromTo(card, { opacity: 0, y: 50 }, {
+        opacity: 1, y: 0, duration: 0.8, ease: 'power3.out', delay: (i % 3) * 0.12,
+        scrollTrigger: { trigger: card, start: 'top 90%', once: true }
+      });
+    });
+  }
+
+  /* ---------- Parallax ---------- */
+  function parallaxSections(){
+    document.querySelectorAll('[data-parallax] [data-speed]').forEach(function(layer){
+      var speed = parseFloat(layer.getAttribute('data-speed')) || 0.3;
+      gsap.to(layer, {
+        yPercent: speed * 40,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: layer.closest('[data-parallax]'),
+          start: 'top bottom',
+          end: 'bottom top',
+          scrub: true
+        }
+      });
+    });
+
+    gsap.to('.hero-bg', {
+      yPercent: 14,
+      ease: 'none',
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
+    });
+  }
+
+  /* ---------- Count-up stats ---------- */
+  function countUps(){
+    gsap.utils.toArray('.count').forEach(function(el){
+      var target = parseFloat(el.getAttribute('data-target'));
+      var obj = { v: 0 };
+      ScrollTrigger.create({
+        trigger: el, start: 'top 85%', once: true,
+        onEnter: function(){
+          gsap.to(obj, {
+            v: target, duration: 2, ease: 'power2.out',
+            onUpdate: function(){ el.textContent = Math.floor(obj.v).toLocaleString(); }
+          });
+        }
+      });
+    });
+  }
+
+  /* ---------- Sticky nav on scroll ---------- */
+  var nav = document.getElementById('siteNav');
+  ScrollTrigger.create({
+    start: 'top -80',
+    end: 99999,
+    toggleClass: { targets: nav, className: 'scrolled' }
+  });
+
+  /* ---------- Mobile hamburger menu ---------- */
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  var menuOpen = false;
+  var menuTl = gsap.timeline({ paused: true })
+    .set(mobileMenu, { visibility: 'visible' })
+    .to(mobileMenu, { x: '0%', duration: 0.55, ease: 'power4.inOut' })
+    .from('.mobile-menu a', { opacity: 0, y: 24, duration: 0.5, stagger: 0.06, ease: 'power3.out' }, '-=0.25');
+
+  function toggleMenu(){
+    menuOpen = !menuOpen;
+    hamburger.classList.toggle('active', menuOpen);
+    hamburger.setAttribute('aria-expanded', menuOpen);
+    if(menuOpen){ menuTl.play(); } else { menuTl.reverse(); }
+  }
+  hamburger.addEventListener('click', toggleMenu);
+  document.querySelectorAll('.mobile-menu a').forEach(function(a){
+    a.addEventListener('click', function(){ if(menuOpen) toggleMenu(); });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(openItem){
+        if(openItem !== item){
+          openItem.classList.remove('open');
+          openItem.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- Booking form validation ---------- */
+  var form = document.getElementById('bookingForm');
+  var successPanel = document.getElementById('formSuccess');
+  var phoneRegex = /^[0-9()+\-\s]{7,20}$/;
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var valid = true;
+
+    var nameField = form.querySelector('[name="name"]');
+    var nameWrap = nameField.closest('.field');
+    if(nameField.value.trim().length < 2){
+      nameWrap.classList.add('invalid'); valid = false;
+    } else { nameWrap.classList.remove('invalid'); }
+
+    var phoneField = form.querySelector('[name="phone"]');
+    var phoneWrap = phoneField.closest('.field');
+    if(!phoneRegex.test(phoneField.value.trim())){
+      phoneWrap.classList.add('invalid'); valid = false;
+    } else { phoneWrap.classList.remove('invalid'); }
+
+    var serviceField = form.querySelector('[name="service"]');
+    var serviceWrap = serviceField.closest('.field');
+    if(!serviceField.value){
+      serviceWrap.classList.add('invalid'); valid = false;
+    } else { serviceWrap.classList.remove('invalid'); }
+
+    if(valid){
+      form.style.display = 'none';
+      successPanel.classList.add('show');
+      gsap.fromTo(successPanel, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: 'power3.out' });
+    } else {
+      var firstInvalid = form.querySelector('.invalid');
+      if(firstInvalid) firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  });
+
+  ['name','phone','service'].forEach(function(name){
+    var f = form.querySelector('[name="' + name + '"]');
+    f.addEventListener('input', function(){ f.closest('.field').classList.remove('invalid'); });
+    f.addEventListener('change', function(){ f.closest('.field').classList.remove('invalid'); });
+  });
+
+})();
+</script>
+</body>
+</html>
