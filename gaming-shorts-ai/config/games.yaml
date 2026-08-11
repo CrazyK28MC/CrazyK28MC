@@ -1,0 +1,63 @@
+# Games this factory can generate content about, and where to look for trend
+# signals about each. `search_terms` feed YouTube/Google Trends/Reddit
+# queries. `subreddits` are hit via public unauthenticated JSON endpoints.
+games:
+  Roblox:
+    search_terms: ["roblox update", "roblox new game", "roblox secret", "roblox glitch"]
+    subreddits: ["roblox", "RobloxDevelopers"]
+    footage_dir: "Roblox"
+    formats: [hidden_secret, mystery, update_reaction, weird_glitch]
+  Minecraft:
+    search_terms: ["minecraft update", "minecraft secret", "minecraft myth", "minecraft rare"]
+    subreddits: ["Minecraft", "minecraftsuggestions"]
+    footage_dir: "Minecraft"
+    formats: [myth_test, mystery, hidden_secret, rare_event]
+  Fortnite:
+    search_terms: ["fortnite update", "fortnite secret", "fortnite glitch", "fortnite new season"]
+    subreddits: ["FortNiteBR"]
+    footage_dir: "Fortnite"
+    formats: [update_reaction, weird_glitch, rare_event]
+  GTA:
+    search_terms: ["gta online update", "gta 6", "gta secret", "gta glitch"]
+    subreddits: ["GTA"]
+    footage_dir: "GTA"
+    formats: [mystery, weird_glitch, hidden_secret]
+  "Among Us":
+    search_terms: ["among us update", "among us new mode"]
+    subreddits: ["AmongUs"]
+    footage_dir: "AmongUs"
+    formats: [survival_challenge, mystery]
+  "Geometry Dash":
+    search_terms: ["geometry dash new level", "geometry dash update"]
+    subreddits: ["geometrydash"]
+    footage_dir: "GeometryDash"
+    formats: [survival_challenge, rare_event]
+  "99 Nights in the Forest":
+    search_terms: ["99 nights in the forest update", "99 nights in the forest secret"]
+    subreddits: ["roblox"]
+    footage_dir: "99NightsInTheForest"
+    formats: [survival_challenge, mystery, hidden_secret]
+  "Grow a Garden":
+    search_terms: ["grow a garden update", "grow a garden secret", "grow a garden rare"]
+    subreddits: ["roblox"]
+    footage_dir: "GrowAGarden"
+    formats: [rare_event, mystery, update_reaction]
+  "Steal a Brainrot":
+    search_terms: ["steal a brainrot update", "steal a brainrot secret"]
+    subreddits: ["roblox"]
+    footage_dir: "StealABrainrot"
+    formats: [rare_event, mystery, update_reaction]
+  Doors:
+    search_terms: ["doors roblox update", "doors roblox secret entity"]
+    subreddits: ["DoorsRoblox", "roblox"]
+    footage_dir: "Doors"
+    formats: [mystery, hidden_secret, survival_challenge]
+
+# The trend research stage also runs a "wildcard" pass with no fixed game
+# list, using generic queries below, so newly-trending games not in this
+# list can still surface and get a footage_dir suggestion in the dashboard.
+wildcard_search_terms:
+  - "trending roblox game this week"
+  - "viral minecraft video"
+  - "new viral game 2026"
+  - "youtube shorts gaming trend"

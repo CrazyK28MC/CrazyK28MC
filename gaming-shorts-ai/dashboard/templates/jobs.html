@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Jobs{% endblock %}
+{% block content %}
+<h1>Jobs</h1>
+<div class="card">
+  {% for job in jobs %}
+  <a class="list-row" href="/jobs/{{ job.id }}">
+    <span>#{{ job.id }} {{ job.job_type }} ({{ job.channel_id }})</span>
+    <span class="badge {{ job.status }}">{{ job.status }}</span>
+  </a>
+  {% else %}
+  <p class="muted">No jobs yet. Produce a video from the Home tab.</p>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Job #{{ job.id }}{% endblock %}
+{% block content %}
+<h1>Job #{{ job.id }} <span class="badge {{ job.status }}">{{ job.status }}</span></h1>
+<div class="card">
+  <p><strong>Type:</strong> {{ job.job_type }}</p>
+  <p><strong>Channel:</strong> {{ job.channel_id }}</p>
+  {% if job.video_id %}<p><strong>Video:</strong> <a href="/videos/{{ job.video_id }}">#{{ job.video_id }}</a></p>{% endif %}
+  {% if job.result %}<p><strong>Result:</strong> {{ job.result }}</p>{% endif %}
+</div>
+<div class="card">
+  <h2>Log</h2>
+  <pre class="log">{{ job.log or "(no log yet)" }}</pre>
+</div>
+<script>
+  // Live-ish progress: reload every 4s while the job is still pending/running.
+  {% if job.status in ("pending", "running") %}
+  setTimeout(() => location.reload(), 4000);
+  {% endif %}
+</script>
+{% endblock %}

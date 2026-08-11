@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Videos{% endblock %}
+{% block content %}
+<h1>Videos</h1>
+<div class="card">
+  {% for v in videos %}
+  <a class="list-row" href="/videos/{{ v.id }}">
+    <span>{{ v.title or (v.game + " / " + v.format) }}<br><span class="muted">{{ v.game }} · {{ v.format }}</span></span>
+    <span class="badge {{ v.stage }}">{{ v.stage }}</span>
+  </a>
+  {% else %}
+  <p class="muted">No videos yet.</p>
+  {% endfor %}
+</div>
+{% endblock %}

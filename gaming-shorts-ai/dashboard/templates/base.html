@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>{% block title %}Gaming Shorts AI Factory{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">🎮 Shorts Factory</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/jobs">Jobs</a>
+      <a href="/videos">Videos</a>
+      <a href="/analytics">Analytics</a>
+      <a href="/settings">Settings</a>
+    </nav>
+  </header>
+  <main class="content">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

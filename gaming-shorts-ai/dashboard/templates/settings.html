@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Settings{% endblock %}
+{% block content %}
+<h1>Settings</h1>
+{% for cid, cfg in channels.items() %}
+<div class="card">
+  <h2>{{ cfg.display_name }}</h2>
+  <form method="post" action="/settings/{{ cid }}">
+    <label>Minimum viral score (0-100) — ideas below this are never scripted</label>
+    <input type="number" name="viral_score_min" value="{{ cfg.viral_score_min }}" min="0" max="100" step="1">
+    <label>Minimum quality score (0-100) — renders below this never upload</label>
+    <input type="number" name="quality_score_min" value="{{ cfg.quality_score_min }}" min="0" max="100" step="1">
+    <label>Videos per day</label>
+    <input type="number" name="videos_per_day" value="{{ cfg.videos_per_day }}" min="0" max="10" step="1">
+    <label>Games (comma-separated — this is the channel's niche)</label>
+    <input type="text" name="games" value="{{ cfg.games | join(', ') }}">
+    <button class="big-button secondary" type="submit">Save</button>
+  </form>
+</div>
+{% endfor %}
+
+<div class="card">
+  <h2>Per-game learned multipliers</h2>
+  <p class="muted">Auto-tuned by the learning loop from real analytics — higher means that game/format is outperforming, so it gets picked more often.</p>
+  <table>
+    {% for game, mult in formula.game_performance_multiplier.items() %}
+    <tr><td>{{ game }}</td><td>{{ mult }}</td></tr>
+    {% endfor %}
+  </table>
+</div>
+{% endblock %}

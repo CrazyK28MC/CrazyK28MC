@@ -1,0 +1,68 @@
+# The "Gaming Shorts Viral Formula" — structural pattern, not content.
+# The learning loop (learning/feedback_loop.py) rewrites the numeric weights
+# in this file over time based on real analytics. Edit beat_templates by hand
+# any time; the pipeline always re-reads this file before generating a script.
+
+target_duration_seconds: {min: 20, max: 60, ideal: 38}
+
+beats:
+  - name: hook
+    window_pct: [0.0, 0.04]          # first ~1.5s of a 38s video
+    goal: "State a claim/question or show an on-screen anomaly. Zero setup."
+    forbidden_phrases: ["hey guys", "welcome back", "in this video", "so today", "hey everyone"]
+    max_sentences: 1
+  - name: setup
+    window_pct: [0.04, 0.20]
+    goal: "Show the strange/at-stake thing. One sentence of narration max."
+    max_sentences: 2
+  - name: escalation
+    window_pct: [0.20, 0.65]
+    goal: "Stack 2-4 'and then' beats, each stranger than the last."
+    min_visual_cuts: 3
+    cut_interval_seconds: [1.0, 3.0]
+  - name: surprise
+    window_pct: [0.65, 0.90]
+    goal: "Subvert the expectation set in setup. This is the retention cliff."
+  - name: payoff
+    window_pct: [0.90, 1.0]
+    goal: "Resolve the open loop concretely. End on the result, not a fade."
+    replay_hook: true               # try to end on a line that rewards a 2nd watch
+
+pacing:
+  new_visual_stimulus_every_seconds: [1, 3]
+  zoom_on_beat_boundary: true
+  shake_on_cv_highlight_score_above: 0.75
+  caption_word_group_size: [2, 4]   # words shown per caption chunk
+
+# Weighting used by research/viral_scorer.py — auto-tuned by the learning loop
+scoring_weights:
+  popularity: 0.22
+  growth_rate: 0.20
+  search_demand: 0.15
+  novelty: 0.13
+  hook_potential: 0.15
+  surprise_potential: 0.10
+  competition_penalty: 0.05
+
+# Per-game multiplier, auto-tuned by learning/feedback_loop.py from analytics
+game_performance_multiplier:
+  Minecraft: 1.0
+  Roblox: 1.0
+  Fortnite: 1.0
+  GTA: 1.0
+  "Among Us": 1.0
+  "Geometry Dash": 1.0
+  "99 Nights in the Forest": 1.0
+  "Grow a Garden": 1.0
+  "Steal a Brainrot": 1.0
+  Doors: 1.0
+
+# Per-format-type multiplier (mystery/fact/challenge/etc), auto-tuned
+format_performance_multiplier:
+  mystery: 1.0
+  hidden_secret: 1.0
+  myth_test: 1.0
+  survival_challenge: 1.0
+  update_reaction: 1.0
+  weird_glitch: 1.0
+  rare_event: 1.0

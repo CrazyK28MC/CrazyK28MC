@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% block title %}Home - Shorts Factory{% endblock %}
+{% block content %}
+<h1>Automation control</h1>
+
+<div class="card">
+  {% if automation_enabled %}
+    <p>Status: <span class="badge done">RUNNING</span> — the scheduler will keep producing videos at each channel's configured times.</p>
+    <form method="post" action="/automation/stop">
+      <button class="big-button stop" type="submit">⏹ STOP AUTOMATION</button>
+    </form>
+  {% else %}
+    <p>Status: <span class="badge failed">PAUSED</span> — no scheduled videos will be produced.</p>
+    <form method="post" action="/automation/start">
+      <button class="big-button start" type="submit">▶ START AUTOMATION</button>
+    </form>
+  {% endif %}
+  <p class="muted">Worker thread: {{ "alive" if worker_running else "not running" }}
+    {% if current_job_id %}— currently running job #{{ current_job_id }}{% endif %}</p>
+</div>
+
+<div class="card">
+  <h2>Produce one video now</h2>
+  <form method="post" action="/produce">
+    <label>Channel</label>
+    <select name="channel_id">
+      {% for cid, cfg in channels.items() %}
+      <option value="{{ cid }}">{{ cfg.display_name }}</option>
+      {% endfor %}
+    </select>
+    <label>Game (optional — leave blank to auto-pick by performance)</label>
+    <input type="text" name="game" placeholder="e.g. Minecraft">
+    <div class="checkbox-row">
+      <input type="checkbox" name="draft" id="draft">
+      <label for="draft" style="margin:0;">Render only, don't upload (I'll approve manually)</label>
+    </div>
+    <button class="big-button secondary" type="submit">Produce now</button>
+  </form>
+</div>
+
+<div class="card">
+  <h2>Gameplay footage library</h2>
+  {% if footage_counts %}
+    <table>
+      {% for game, count in footage_counts.items() %}
+      <tr><td>{{ game }}</td><td>{{ count }} clip(s)</td></tr>
+      {% endfor %}
+    </table>
+  {% else %}
+    <p class="muted">No footage found. Drop clips into gameplay_footage/&lt;Game&gt;/ on the machine running this dashboard.</p>
+  {% endif %}
+</div>
+
+<div class="card">
+  <h2>Recent jobs</h2>
+  {% for job in jobs %}
+  <a class="list-row" href="/jobs/{{ job.id }}">
+    <span>#{{ job.id }} {{ job.job_type }} ({{ job.channel_id }})</span>
+    <span class="badge {{ job.status }}">{{ job.status }}</span>
+  </a>
+  {% else %}
+  <p class="muted">No jobs yet.</p>
+  {% endfor %}
+  <a class="list-row" href="/jobs">View all jobs →</a>
+</div>
+
+<div class="card">
+  <h2>Recent videos</h2>
+  {% for v in videos %}
+  <a class="list-row" href="/videos/{{ v.id }}">
+    <span>{{ v.title or (v.game + " / " + v.format) }}</span>
+    <span class="badge {{ v.stage }}">{{ v.stage }}</span>
+  </a>
+  {% else %}
+  <p class="muted">No videos yet.</p>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,67 @@
+# Global settings. Channel-specific overrides live in channels.yaml.
+
+paths:
+  db: "data/factory.db"
+  gameplay_root: "gameplay_footage"
+  music_root: "assets/music"
+  sfx_root: "assets/sfx"
+  renders_dir: "renders/final"
+  tmp_dir: "renders/tmp"
+  logs_dir: "logs"
+
+llm:
+  provider: "ollama"
+  base_url: "http://localhost:11434"
+  model: "llama3.1:8b-instruct-q4_K_M"
+  temperature: 0.85
+  timeout_seconds: 120
+
+tts:
+  engine: "kokoro"          # kokoro | piper
+  fallback_engine: "piper"
+  sample_rate: 24000
+
+stt:
+  engine: "faster-whisper"
+  model_size: "small.en"
+  device: "cpu"             # cpu | cuda
+  compute_type: "int8"
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  max_duration_seconds: 60
+  min_duration_seconds: 15
+  video_bitrate: "8M"
+  audio_bitrate: "192k"
+
+quality_control:
+  min_score_to_upload: 80
+  min_resolution: [1080, 1920]
+  require_captions: true
+  max_caption_gap_seconds: 4.0
+  min_scene_changes_per_10s: 1
+
+research:
+  youtube_api_quota_reserve_units: 2000   # stop searching once this close to daily cap
+  google_trends_geo: "US"
+  reddit_user_agent: "gaming-shorts-ai-research/1.0"
+  cache_ttl_hours: 6
+
+scoring:
+  viral_score_min_default: 75
+  quality_score_min_default: 80
+
+scheduler:
+  poll_interval_seconds: 60
+  max_concurrent_jobs: 1        # keep at 1 unless you have a strong CPU/GPU
+
+analytics:
+  poll_after_hours: 48
+  poll_interval_hours: 12
+  learning_min_samples_per_bucket: 5
+
+ab_testing:
+  variants_per_concept: 2       # generate N hook/title variants, pick by predicted score
+  enabled: true

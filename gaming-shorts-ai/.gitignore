@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+config/secrets/
+data/
+logs/
+renders/final/*
+renders/tmp/*
+!renders/final/.gitkeep
+!renders/tmp/.gitkeep
+assets/models/
+gameplay_footage/*/
+!gameplay_footage/.gitkeep
+*.log
+.DS_Store

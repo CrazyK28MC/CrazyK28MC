@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Video #{{ video.id }}{% endblock %}
+{% block content %}
+<h1>{{ video.title or (video.game + " / " + video.format) }}</h1>
+<div class="card">
+  <p><span class="badge {{ video.stage }}">{{ video.stage }}</span></p>
+  <p><strong>Game:</strong> {{ video.game }} &nbsp; <strong>Format:</strong> {{ video.format }}</p>
+  {% if video.quality_score %}<p><strong>Quality score:</strong> {{ video.quality_score }}/100</p>{% endif %}
+  {% if video.description %}<p><strong>Description:</strong> {{ video.description }}</p>{% endif %}
+  {% if video.hashtags %}<p><strong>Hashtags:</strong> {{ video.hashtags }}</p>{% endif %}
+  {% if video.youtube_video_id %}
+    <p><a href="https://youtube.com/shorts/{{ video.youtube_video_id }}" target="_blank">▶ View on YouTube</a></p>
+  {% endif %}
+  {% if video.error %}<p style="color:var(--bad)"><strong>Error:</strong> {{ video.error }}</p>{% endif %}
+</div>
+
+{% if video.render_path %}
+<div class="card">
+  <h2>Render</h2>
+  <video controls style="width:100%;border-radius:8px;" src="file://{{ video.render_path }}"></video>
+  <p class="muted">Path: {{ video.render_path }} (browser file:// playback depends on local access;
+    open the file directly on the machine running the factory if it doesn't preview here.)</p>
+</div>
+{% endif %}
+
+{% if video.stage == "ready" %}
+<div class="card">
+  <h2>Approve for upload</h2>
+  <form method="post" action="/videos/{{ video.id }}/publish">
+    <button class="big-button start" type="submit">✅ Publish to YouTube</button>
+  </form>
+</div>
+{% endif %}
+{% endblock %}

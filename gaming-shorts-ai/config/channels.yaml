@@ -1,0 +1,37 @@
+# Multi-channel support. Each channel owns its own game list, voice, upload
+# schedule, and OAuth token file. Add more blocks to run more channels; the
+# orchestrator schedules each independently.
+channels:
+  main:
+    display_name: "My Gaming Shorts Channel"
+    enabled: true
+    games: ["Minecraft", "Roblox", "Fortnite", "GTA", "Among Us",
+            "Geometry Dash", "99 Nights in the Forest", "Grow a Garden",
+            "Steal a Brainrot", "Doors"]
+    voice: "af_heart"          # kokoro voice id, see voiceover/tts_kokoro.py VOICES
+    speaking_rate: 1.05
+    caption_style: "bold_center"
+    videos_per_day: 3
+    upload_times_local: ["09:00", "14:00", "19:30"]
+    timezone: "America/New_York"
+    oauth_token_file: "config/secrets/main_youtube_token.json"
+    viral_score_min: 75
+    quality_score_min: 80
+    branding:
+      watermark_text: null       # optional small corner text, off by default
+      accent_color: "#FFD600"
+
+  # Example of splitting into single-game channels later:
+  # minecraft_only:
+  #   display_name: "Minecraft Shorts"
+  #   enabled: false
+  #   games: ["Minecraft"]
+  #   voice: "am_michael"
+  #   speaking_rate: 1.0
+  #   caption_style: "bold_center"
+  #   videos_per_day: 2
+  #   upload_times_local: ["10:00", "20:00"]
+  #   timezone: "America/New_York"
+  #   oauth_token_file: "config/secrets/minecraft_youtube_token.json"
+  #   viral_score_min: 75
+  #   quality_score_min: 80

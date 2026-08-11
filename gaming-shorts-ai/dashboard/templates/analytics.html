@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Analytics{% endblock %}
+{% block content %}
+<h1>Analytics</h1>
+
+<div class="card">
+  <form method="post" action="/analytics/run_learning">
+    <button class="big-button secondary" type="submit">🔄 Run learning pass now</button>
+  </form>
+  <p class="muted">Normally runs automatically on the interval set by config.analytics.poll_interval_hours. This updates config/formula.yaml's per-game/format multipliers.</p>
+</div>
+
+<div class="card">
+  <h2>By game (last 90 days)</h2>
+  <table>
+    <tr><th>Game</th><th>Videos</th><th>Avg retention %</th><th>Avg views</th></tr>
+    {% for game, s in game_stats.items() %}
+    <tr><td>{{ game }}</td><td>{{ s.n }}</td><td>{{ s.avg_retention_pct }}%</td><td>{{ s.avg_views }}</td></tr>
+    {% endfor %}
+  </table>
+</div>
+
+<div class="card">
+  <h2>By format (last 90 days)</h2>
+  <table>
+    <tr><th>Format</th><th>Videos</th><th>Avg retention %</th><th>Avg views</th></tr>
+    {% for fmt, s in format_stats.items() %}
+    <tr><td>{{ fmt }}</td><td>{{ s.n }}</td><td>{{ s.avg_retention_pct }}%</td><td>{{ s.avg_views }}</td></tr>
+    {% endfor %}
+  </table>
+  {% if not format_stats %}<p class="muted">No analytics yet — data appears here once videos have been live for at least config.analytics.poll_after_hours.</p>{% endif %}
+</div>
+{% endblock %}
